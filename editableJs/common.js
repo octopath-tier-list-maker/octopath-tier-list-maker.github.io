@@ -7,9 +7,9 @@ var selectAllWrap = "<div class='selectAllWrap'></div>";
 var imgGamesFolder = [
     ["octopath", 0, ""],
     ["octo1", 8, "Octopath 1"],
-    ["cotc", 282, "Champions of the Continent"],
+    ["cotc", 295, "Champions of the Continent"],
     ["octo2", 8, "Octopath 2"],
-    ["games", 9, "Team Asano Games"],
+    ["games", 12, "Team Asano Games"],
     ["octopuffs", 10, "Octopuffs"],
     ["rare", 6, "Caits"],
     ["tristrat", 30, "Triangle Strategy"]
