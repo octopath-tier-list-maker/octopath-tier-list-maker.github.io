@@ -11,7 +11,7 @@ var imgGamesFolder = [
     ["octo2", 8, "Octopath 2"],
     ["games", 12, "Team Asano Games"],
     ["octopuffs", 10, "Octopuffs"],
-    ["rare", 6, "Caits"],
+    ["rare", 11, "Caits"],
     ["tristrat", 30, "Triangle Strategy"]
 ];
 
